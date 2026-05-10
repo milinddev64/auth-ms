@@ -1,25 +1,49 @@
-.github
-.vscode
-.idea
+# IDE / editor
+.vscode/
+.idea/
+
+# GitHub Copilot upgrade session artifacts
+.github/java-upgrade/
+
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Environment & secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Logs & temp files
 *.log
 *.tmp
-node_modules
-dist
-build
-coverage
-.env
-.DS_Store
 *.bak
 *.swp
 *.swo
+
+# Archives
 *.zip
 *.tar.gz
 *.7z
+
+# Native binaries
 *.exe
 *.dll
 *.so
 *.dylib
+
+# Python (if any tooling uses it)
 *.pyc
 *.pyo
-__pycache__
-*.egg-info
+__pycache__/
+*.egg-info/
+
+# Node (if any tooling uses it)
+node_modules/
+dist/
+coverage/
